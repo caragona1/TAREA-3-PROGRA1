@@ -1,0 +1,68 @@
+DESAFIO 1
+
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // Registro
+        Console.Write("Crea un usuario: ");
+        string usuarioRegistrado = Console.ReadLine();
+
+        Console.Write("Crea una contraseña: ");
+        string contraseñaRegistrada = Console.ReadLine();
+
+        // Inicio de sesión
+        Console.Write("\nUsuario: ");
+        string usuario = Console.ReadLine();
+
+        Console.Write("Contraseña: ");
+        string contraseña = Console.ReadLine();
+
+        // Verificación
+        if (usuario == usuarioRegistrado && contraseña == contraseñaRegistrada)
+        {
+            Console.WriteLine("Inicio de sesión correcto");
+        }
+        else
+        {
+            Console.WriteLine("Usuario o contraseña incorrectos");
+        }
+    }
+}
+
+
+DESAFIO 2
+
+using System;
+
+class Program
+{
+    // Variables globales (record del juego)
+    static int puntajeRecord = 1000;
+    static string jugadorRecord = "Carlos";
+
+    static void Main(string[] args)
+    {
+        VerificarPuntaje(1200, "Ana");
+        VerificarPuntaje(800, "Luis");
+    }
+
+    static void VerificarPuntaje(int puntaje, string nombreJugador)
+    {
+        if (puntaje > puntajeRecord)
+        {
+            puntajeRecord = puntaje;
+            jugadorRecord = nombreJugador;
+
+            Console.WriteLine("La nueva puntuación más alta es " + puntajeRecord);
+            Console.WriteLine("La puntuación más alta fue lograda por " + jugadorRecord);
+        }
+        else
+        {
+            Console.WriteLine("La puntuación más alta de " + puntajeRecord + " no se ha podido superar");
+            Console.WriteLine("Aún está en manos de " + jugadorRecord);
+        }
+    }
+}

@@ -1,0 +1,111 @@
+DESAFIO 1 
+using System;
+//DESAFIO 1//
+class Program
+{
+    static void Main()
+    {
+        PedirIngresos();
+    }
+
+    static void PedirIngresos()
+    {
+        Console.Write("Nombre: ");
+        string usuario = Console.ReadLine();
+
+        Console.Write("Ingreso mes 1: ");
+        double mes1 = double.Parse(Console.ReadLine());
+
+        Console.Write("Ingreso mes 2: ");
+        double mes2 = double.Parse(Console.ReadLine());
+
+        Console.Write("Ingreso mes 3: ");
+        double mes3 = double.Parse(Console.ReadLine());
+
+        double suma = mes1 + mes2 + mes3;
+        double promedio = suma / 3;
+
+        Console.WriteLine("Hola " + usuario + " en total ganaste " + suma + " y promediaste " + promedio);
+    }
+}// See https://aka.ms/new-console-template for more information
+
+
+
+DESAFIO 2 
+
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        SumarNumeros();
+    }
+
+    static void SumarNumeros()
+    {
+        try
+        {
+            Console.Write("Ingrese el primer número: ");
+            int num1 = int.Parse(Console.ReadLine());
+
+            Console.Write("Ingrese el segundo número: ");
+            int num2 = int.Parse(Console.ReadLine());
+
+            int suma = num1 + num2;
+
+            Console.WriteLine("La suma es: " + suma);
+        }
+        catch
+        {
+            Console.WriteLine("Error: Debes ingresar solo números.");
+        }
+        finally
+        {
+            Console.WriteLine("Programa finalizado.");
+        }
+    }
+}
+
+
+DESAFIO 3
+using System;
+
+class Calculadora
+{
+    public static int Sumar(int a, int b)
+    {
+        return a + b;
+    }
+
+    public static int Restar(int a, int b)
+    {
+        return a - b;
+    }
+
+    public static int Multiplicar(int a, int b)
+    {
+        return a * b;
+    }
+
+    public static int Dividir(int a, int b)
+    {
+        return a / b;
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        int resultado1 = Calculadora.Sumar(1, 5);
+        int resultado2 = Calculadora.Restar(10, 5);
+        int resultado3 = Calculadora.Multiplicar(10, 5);
+        int resultado4 = Calculadora.Dividir(10, 5);
+
+        Console.WriteLine("Suma: " + resultado1);
+        Console.WriteLine("Resta: " + resultado2);
+        Console.WriteLine("Multiplicación: " + resultado3);
+        Console.WriteLine("División: " + resultado4);
+    }
+}
